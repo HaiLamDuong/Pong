@@ -2,6 +2,8 @@
 
 A modern implementation of the classic arcade game Pong, built with Pygame. Test your reflexes against an AI opponent in this timeless table tennis simulation!
 
+[](https://github.com/user-attachments/assets/d0f9aa2c-a9e9-4380-8cf7-89f1f1bba5de)
+
 ## Quick Start
 
 1. Install the required dependencies:
